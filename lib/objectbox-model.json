@@ -1,0 +1,414 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:2962579780537594759",
+      "lastPropertyId": "30:5473653846024956989",
+      "name": "StoryObjectBox",
+      "properties": [
+        {
+          "id": "1:97606503289813034",
+          "name": "id",
+          "type": 6,
+          "flags": 129
+        },
+        {
+          "id": "2:6285480559740659261",
+          "name": "version",
+          "type": 6
+        },
+        {
+          "id": "3:1455186831852939171",
+          "name": "type",
+          "type": 9
+        },
+        {
+          "id": "4:4895366266528452927",
+          "name": "year",
+          "type": 6
+        },
+        {
+          "id": "5:3493347036869873160",
+          "name": "month",
+          "type": 6
+        },
+        {
+          "id": "6:3490487563053838054",
+          "name": "day",
+          "type": 6
+        },
+        {
+          "id": "7:6774169397346542505",
+          "name": "starred",
+          "type": 1
+        },
+        {
+          "id": "8:7221060550241170408",
+          "name": "feeling",
+          "type": 9
+        },
+        {
+          "id": "9:4952094039664744075",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "10:4961981479060558999",
+          "name": "updatedAt",
+          "type": 10
+        },
+        {
+          "id": "11:9125848120865526787",
+          "name": "movedToBinAt",
+          "type": 10
+        },
+        {
+          "id": "12:5871534476772289101",
+          "name": "changes",
+          "type": 30
+        },
+        {
+          "id": "13:6005849190320169908",
+          "name": "tags",
+          "type": 30
+        },
+        {
+          "id": "17:8623820136669220816",
+          "name": "metadata",
+          "type": 9
+        },
+        {
+          "id": "18:1429297690659026930",
+          "name": "hour",
+          "type": 6
+        },
+        {
+          "id": "19:862060011000399226",
+          "name": "minute",
+          "type": 6
+        },
+        {
+          "id": "20:4113637293536721721",
+          "name": "second",
+          "type": 6
+        },
+        {
+          "id": "21:5147940647382545592",
+          "name": "permanentlyDeletedAt",
+          "type": 10
+        },
+        {
+          "id": "22:7678166380701811232",
+          "name": "lastSavedDeviceId",
+          "type": 9
+        },
+        {
+          "id": "23:4928182202971877211",
+          "name": "showDayCount",
+          "type": 1
+        },
+        {
+          "id": "24:7561688432028578210",
+          "name": "assets",
+          "type": 27
+        },
+        {
+          "id": "25:5807327571729293497",
+          "name": "preferences",
+          "type": 9
+        },
+        {
+          "id": "28:421098968365083050",
+          "name": "latestContent",
+          "type": 9
+        },
+        {
+          "id": "29:2326009534719657446",
+          "name": "draftContent",
+          "type": 9
+        },
+        {
+          "id": "30:5473653846024956989",
+          "name": "templateId",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:5548558812249966101",
+      "lastPropertyId": "10:1120015455933452719",
+      "name": "TagObjectBox",
+      "properties": [
+        {
+          "id": "1:5046052891972916251",
+          "name": "id",
+          "type": 6,
+          "flags": 129
+        },
+        {
+          "id": "2:8744880092533568590",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:7863427692914238443",
+          "name": "version",
+          "type": 6
+        },
+        {
+          "id": "4:6417690656797806340",
+          "name": "starred",
+          "type": 1
+        },
+        {
+          "id": "5:3138951263147849158",
+          "name": "emoji",
+          "type": 9
+        },
+        {
+          "id": "6:3746821438504660808",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "7:4116584270770327746",
+          "name": "updatedAt",
+          "type": 10
+        },
+        {
+          "id": "8:6011272584059291333",
+          "name": "index",
+          "type": 6
+        },
+        {
+          "id": "9:4397546260987904187",
+          "name": "permanentlyDeletedAt",
+          "type": 10
+        },
+        {
+          "id": "10:1120015455933452719",
+          "name": "lastSavedDeviceId",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "4:8652388247732271380",
+      "lastPropertyId": "7:4080067487898077389",
+      "name": "PreferenceObjectBox",
+      "properties": [
+        {
+          "id": "1:5845189424486968777",
+          "name": "id",
+          "type": 6,
+          "flags": 129
+        },
+        {
+          "id": "2:7879389423381012812",
+          "name": "key",
+          "type": 9
+        },
+        {
+          "id": "3:6346675735678687120",
+          "name": "value",
+          "type": 9
+        },
+        {
+          "id": "4:5487565668895572636",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "5:6079525654333709276",
+          "name": "updatedAt",
+          "type": 10
+        },
+        {
+          "id": "6:7741946128893402175",
+          "name": "permanentlyDeletedAt",
+          "type": 10
+        },
+        {
+          "id": "7:4080067487898077389",
+          "name": "lastSavedDeviceId",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "5:4094713120589114734",
+      "lastPropertyId": "9:7601477478707634423",
+      "name": "AssetObjectBox",
+      "properties": [
+        {
+          "id": "1:5906669873848364603",
+          "name": "id",
+          "type": 6,
+          "flags": 129
+        },
+        {
+          "id": "3:9061464992410544713",
+          "name": "cloudDestinations",
+          "type": 9
+        },
+        {
+          "id": "4:7161480163824462596",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "5:4609595509255257773",
+          "name": "updatedAt",
+          "type": 10
+        },
+        {
+          "id": "6:7819533052746471106",
+          "name": "permanentlyDeletedAt",
+          "type": 10
+        },
+        {
+          "id": "7:5781354513111192719",
+          "name": "lastSavedDeviceId",
+          "type": 9
+        },
+        {
+          "id": "8:1856515659629711057",
+          "name": "originalSource",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "6:4197752153260494722",
+      "lastPropertyId": "9:7022531881534829655",
+      "name": "TemplateObjectBox",
+      "properties": [
+        {
+          "id": "1:4888786211485405431",
+          "name": "id",
+          "type": 6,
+          "flags": 129
+        },
+        {
+          "id": "2:965504840504950186",
+          "name": "index",
+          "type": 6
+        },
+        {
+          "id": "3:8534163020409733992",
+          "name": "tags",
+          "type": 27
+        },
+        {
+          "id": "4:5109357445308744818",
+          "name": "content",
+          "type": 9
+        },
+        {
+          "id": "5:2667031694050257510",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "6:7266303846030833481",
+          "name": "updatedAt",
+          "type": 10
+        },
+        {
+          "id": "7:7271579894459585661",
+          "name": "permanentlyDeletedAt",
+          "type": 10
+        },
+        {
+          "id": "8:7677675212420904566",
+          "name": "lastSavedDeviceId",
+          "type": 9
+        },
+        {
+          "id": "9:7022531881534829655",
+          "name": "preferences",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "7:7447837682900434922",
+      "lastPropertyId": "8:5312486173104212263",
+      "name": "RelaxSoundMixBox",
+      "properties": [
+        {
+          "id": "1:313537167867615676",
+          "name": "id",
+          "type": 6,
+          "flags": 129
+        },
+        {
+          "id": "2:4518666253956758444",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:8484003766353545544",
+          "name": "sounds",
+          "type": 9
+        },
+        {
+          "id": "4:713199041146636257",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "5:7838093783314215653",
+          "name": "updatedAt",
+          "type": 10
+        },
+        {
+          "id": "6:359413979246993001",
+          "name": "permanentlyDeletedAt",
+          "type": 10
+        },
+        {
+          "id": "7:764543406322651921",
+          "name": "lastSavedDeviceId",
+          "type": 9
+        },
+        {
+          "id": "8:5312486173104212263",
+          "name": "index",
+          "type": 6
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "7:7447837682900434922",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [
+    114680069077451626
+  ],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [
+    7351525936100002271,
+    3655265263412929559,
+    4968158570417504072,
+    957469211671557087,
+    8481003567609178682,
+    8289181544945165894,
+    7601477478707634423,
+    5301328484806180063,
+    8536407145733065373
+  ],
+  "retiredRelationUids": [],
+  "version": 1
+}

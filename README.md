@@ -1,6 +1,5 @@
 # StoryPad - Open Source Diary & Journal App
 
-[![GitHub stars](https://img.shields.io/github/stars/theachoem/storypad?style=social)](https://github.com/theachoem/storypad/stargazers) [![GitHub license](https://img.shields.io/github/license/theachoem/storypad)](LICENSE) [![GitHub issues](https://img.shields.io/github/issues/theachoem/storypad)](https://github.com/theachoem/storypad/issues)
 
 📝 **StoryPad** is a beautiful, privacy-first, open source journal & diary app designed for people who value simplicity, minimalism, and control over their personal data.
 
@@ -8,7 +7,6 @@ Capture your _notes, thoughts, emotions, workouts, travels, stories, novels, poe
 
 > No folders. No tabs. Just your life, beautifully organized. Your story flows like life does: naturally.
 
-[![Play Store](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.tc.writestory) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white)](https://testflight.apple.com/join/y2F3vBUx)
 
 ## 🌟 <StoryPad> Key Features
 
@@ -54,10 +52,8 @@ StoryPad is designed with simplicity in mind, both in its UI and codebase. We ai
 
 ### 1. State Management:
 
-StoryPad uses Provider and Stateful widgets to manage its state, distinctly organized into three levels to avoid confusion:
+StoryPad uses Provider and Stateful widgets to manage its state, distinctly organized a level to avoid confusion:
 
-- Global State: Managed by [ProviderScope](lib/provider_scope.dart), disposed when the app closes.
-- View State: Managed by [ViewModelProvider](lib/widgets/view/view_model_provider.dart), disposed when the page closes.
 - Widget State: Managed by Stateful widgets, where the widget itself controls its own state and is disposed when removed from the tree.
 
 ### 2. MVVM Pattern:
@@ -79,12 +75,3 @@ Feel free to clone the StoryPad repository and explore the code. It’s a great 
 
 A big thank you to the maintainers of the packages StoryPad relies on - without their work, StoryPad wouldn’t be possible. You can view all the dependencies in the [pubspec.yaml](pubspec.yaml) file.
 
-## 📄 License
-
-StoryPad is licensed under the GNU General Public License v3.0. See the [LICENSE](LICENSE) file for details.
-
-We chose the GPL license to ensure that StoryPad’s source code remains free and open. Anyone can use, study, modify, and distribute it - but any modifications must also remain open-source under the same license.
-
-🌐 **Website:** [StoryPad.me](https://storypad.me) - Explore the official StoryPad website for features, screenshots, and more.  
-💻 **App Source Code:** [github.com/theachoem/storypad](https://github.com/theachoem/storypad)  
-🖥 **Website Source Code:** [github.com/theachoem/storypad.me](https://github.com/theachoem/storypad.me)
